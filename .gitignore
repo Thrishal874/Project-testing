@@ -1,0 +1,13 @@
+target/
+.idea/
+.settings/
+.project
+.classpath
+*.log
+*.tmp
+*.bak
+*.swp
+*.class
+bin/
+test-output/
+.DS_Store
